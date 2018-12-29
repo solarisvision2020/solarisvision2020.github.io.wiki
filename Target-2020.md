@@ -1,4 +1,4 @@
-# Target 2020
+# Target 2020 [Stay hungry until you get it]
 We have full proof plan with alpha, beta, gama phases. Agile methodologies with project management tools.
 ## Alpha Phase
 - First phase which is learning phase.
